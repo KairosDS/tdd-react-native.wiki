@@ -1,4 +1,4 @@
-Construir una aplicación <span style="color: #ff8300">React Native</span> siguiendo la metodología <span style="color: #ff8300">TDD</span> es terriblemente sencillo, terriblemente divertido, y terriblemente efectivo. En este tutorial se va mostrar tanto la descarga y puesta en marcha de un proyecto React Native como el ciclo de desarrollo mediante TDD para construir una aplicación iOS/Android.
+Construir una aplicación <span style="color: #ff8300">React Native</span> siguiendo la metodología <span style="color: #ff8300">TDD</span> es terriblemente sencillo, terriblemente divertido y terriblemente efectivo. En este tutorial se va mostrar tanto la descarga y puesta en marcha de un proyecto React Native como el ciclo de desarrollo mediante TDD para construir una aplicación iOS/Android.
 
 <h3 style="margin-top: 36px">El entorno</h3>
 Para seguir este tutorial tan solo necesitas un entorno de desarrollo JavaScript y tener Git y Node.js instalados. Si deseas probar la aplicación en un dispositivo iOS/Android (ya sea un emulador o un dispositivo físico) necesitarás instalar y configurar herramientas adicionales, como XCode y/o Android Studio.
@@ -11,15 +11,15 @@ Para seguir este tutorial tan solo necesitas un entorno de desarrollo JavaScript
 <h3 style="margin-top: 36px">Las herramientas</h3>
 Las herramientas de testing que vamos a usar son:
 <ul>
- 	<li>Enzyme</li>
- 	<li>Mocha</li>
- 	<li>Chai</li>
+ 	<li>Jest como <em>test runner</em></li>
+ 	<li>Enzyme como <em>testing utility</em></li>
+ 	<li>Chai como <em>assertion utility</em></li>
 </ul>
 
 <blockquote>Aunque no es estrictamente necesario, se recomienda tener unas nociones básicas de dichos frameworks para seguir este tutorial (ya que no vamos a entrar en detalles sobre su sintaxis y uso). Puedes encontrar toda la información necesaria para sacar el máximo de ellos en:
 
+<a href="https://facebook.github.io/jest/docs/en/getting-started.html">https://facebook.github.io/jest/docs/en/getting-started.html</a>
 <a href="http://airbnb.io/enzyme/docs/api/index.html">http://airbnb.io/enzyme/docs/api/index.html</a>
-<a href="https://mochajs.org/#getting-started">https://mochajs.org/#getting-started</a>
 <a href="http://chaijs.com/api/bdd">http://chaijs.com/api/bdd</a></blockquote>
 
 <h3 style="margin-top: 36px">La aplicación</h3>
